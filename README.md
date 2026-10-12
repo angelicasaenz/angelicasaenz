@@ -16,7 +16,7 @@ Fortaleciendo activamente mis competencias en el ecosistema Java, aplicando prin
 ### Herramientas y Metodologías
 - **Control de Versiones:** Git, GitHub (Flujos de trabajo con ramas Feature Branching y Pull Requests)
 - **Entornos de Desarrollo:** IntelliJ IDEA
-- **Modelado y Pruebas:** UML (StarUML), Postman, JUnit 5, Mockito
+- **Modelado y Pruebas:** UML, Postman, JUnit 5, Mockito
 - **Gestión:** Maven, Trello (Metodología Scrum)
 
 ---
