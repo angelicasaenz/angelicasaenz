@@ -1,35 +1,48 @@
 # Angélica Sáenz
 
-Estudiante de Ingeniería de Software enfocada en el desarrollo Java Backend y bases del desarrollo de software. En constante aprendizaje sobre la creación de aplicaciones web, diseño de APIs RESTful, persistencia de datos y buenas prácticas de programación.
+Software Engineering Student · Backend & Full-Stack (Java · Spring Boot)
 
-Fortaleciendo activamente mis competencias en el ecosistema Java, aplicando principios de programación orientada a objetos, pruebas unitarias y flujos de trabajo colaborativos con Git.
-
----
-
-## Perfil Técnico y Herramientas
-
-### Lenguajes y Frameworks
-- **Lenguajes:** Java (JDK 17+)
-- **Frameworks Backend:** Spring Boot 3, Spring Data JPA, Spring Security
-- **Bases de Datos:** MySQL, PostgreSQL
-
-### Herramientas y Metodologías
-- **Control de Versiones:** Git, GitHub (Flujos de trabajo con ramas Feature Branching y Pull Requests)
-- **Entornos de Desarrollo:** IntelliJ IDEA
-- **Modelado y Pruebas:** UML, Postman, JUnit 5, Mockito
-- **Gestión:** Maven, Trello (Metodología Scrum)
+[LinkedIn](https://linkedin.com/in/angelicasaenz) · [Portfolio](https://github.com/angelicasaenz/portafolio) · [Email](mailto:your-email@example.com)
 
 ---
 
-## Enfoque de Aprendizaje Actual
+## Stack
 
-- Profundización en arquitectura en capas (Layered Architecture) y patrones de diseño backend.
-- Construcción e integración de APIs RESTful con persistencia relacional y autenticación con JWT.
-- Fortalecimiento de la lógica de programación, estructuras de datos y algoritmos.
-- Aplicación de buenas prácticas de código limpio y principios SOLID.
+<table>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=java,spring,maven&theme=dark" alt="Java, Spring, Maven" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Data</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="MySQL, PostgreSQL, MongoDB" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Frontend & Tools</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=angular,ts,html,css,git,github&theme=dark" alt="Angular, TypeScript, HTML, CSS, Git, GitHub" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Contacto Profesional
+## Pinned work
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Angélica_Sáenz-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angelica-saenz/)
+| Repo | Scope | Stack | Notes |
+| :--- | :--- | :--- | :--- |
+| [portafolio](https://github.com/angelicasaenz/portafolio) | Personal site and project showcase | HTML, CSS, JS | In progress |
+| [aurora](https://github.com/angelicasaenz/aurora) | Rescue, animal tracking, and adoption platform | Spring Boot, PostgreSQL, React | Full-stack web app |
+| [asgard-pets](https://github.com/angelicasaenz/asgard-pets) | Commercial management system in development | Java, Spring Boot, MySQL | OOP & REST API |
+| [valhalla-vault](https://github.com/angelicasaenz/valhalla-vault) | Digital banking system (fictional company) | Spring Boot, Angular | Architecture in progress |
+
+---
+
+## Focus
+
+- Designing REST APIs with JPA/Hibernate, validation, security, and automated testing (`JUnit 5`, `Mockito`).
+- Relational and document data modeling, clean Git workflows, and clear repository documentation.
