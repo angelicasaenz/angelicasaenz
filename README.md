@@ -1,48 +1,39 @@
-# Angélica Sáenz
+<img src="./header.svg" alt="Angélica Sáenz — Backend Developer · Java · Spring Boot" width="760" />
 
-Software Engineering Student · Backend & Full-Stack (Java · Spring Boot)
+Software Engineering student building APIs and web systems with Java and Spring Boot.
 
 [LinkedIn](https://linkedin.com/in/angelicasaenz) · [Portfolio](https://github.com/angelicasaenz/portafolio) · [Email](mailto:your-email@example.com)
 
 ---
 
+## Right now
+
+- **Aurora** — full-stack system to manage animal rescues and adoptions for a foundation, built with Spring Boot, PostgreSQL, and React.
+- **Asgard Pets** — expanding REST APIs and core Java modeling toward a cleaner backend architecture.
+
+---
+
 ## Stack
 
-<table>
-  <tr>
-    <td><strong>Backend</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=java,spring,maven&theme=dark" alt="Java, Spring, Maven" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Data</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="MySQL, PostgreSQL, MongoDB" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Frontend & Tools</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=angular,ts,html,css,git,github&theme=dark" alt="Angular, TypeScript, HTML, CSS, Git, GitHub" />
-    </td>
-  </tr>
-</table>
+**Backend**  
+<img src="https://skillicons.dev/icons?i=java,spring,maven,postman&theme=dark" alt="Java, Spring Boot, Maven, Postman" />
+
+**Databases**  
+<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL, PostgreSQL" />
+
+**Frontend (growing)**  
+<img src="https://skillicons.dev/icons?i=react,js,html,css&theme=dark" alt="React, JavaScript, HTML, CSS" />
+
+**Tools and workflow**  
+<img src="https://skillicons.dev/icons?i=git,github,idea&theme=dark" alt="Git, GitHub, IntelliJ IDEA" />
+
+<sub>JUnit 5 & Mockito · UML · Feature Branching & Pull Requests · Scrum</sub>
 
 ---
 
-## Pinned work
+## Currently digging into
 
-| Repo | Scope | Stack | Notes |
-| :--- | :--- | :--- | :--- |
-| [portafolio](https://github.com/angelicasaenz/portafolio) | Personal site and project showcase | HTML, CSS, JS | In progress |
-| [aurora](https://github.com/angelicasaenz/aurora) | Rescue, animal tracking, and adoption platform | Spring Boot, PostgreSQL, React | Full-stack web app |
-| [asgard-pets](https://github.com/angelicasaenz/asgard-pets) | Commercial management system in development | Java, Spring Boot, MySQL | OOP & REST API |
-| [valhalla-vault](https://github.com/angelicasaenz/valhalla-vault) | Digital banking system (fictional company) | Spring Boot, Angular | Architecture in progress |
-
----
-
-## Focus
-
-- Designing REST APIs with JPA/Hibernate, validation, security, and automated testing (`JUnit 5`, `Mockito`).
-- Relational and document data modeling, clean Git workflows, and clear repository documentation.
+- Layered architecture and backend design patterns
+- RESTful APIs with JWT authentication and Spring Security
+- Data structures and algorithms
+- SOLID principles and unit testing
