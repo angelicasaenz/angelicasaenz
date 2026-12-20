@@ -10,8 +10,7 @@
 
 </div>
 
-Software Engineering student. I build APIs and web systems with Java and Spring Boot,
-and I like every project to solve a real problem.
+Software Engineering student building REST APIs and backend systems with Java and Spring Boot, focused on clean data modeling and maintainable code.
 
 ---
 
